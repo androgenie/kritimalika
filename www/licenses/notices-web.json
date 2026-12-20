@@ -1,0 +1,51 @@
+{
+ "groups": [
+  {
+   "license": "OFL-1.1",
+   "text": "OFL-1.1.txt",
+   "families": [
+    "Eczar",
+    "Hind"
+   ],
+   "items": [
+    {
+     "name": "Eczar",
+     "version": "weights 500, 600, 700",
+     "url": "https://scripts.sil.org/OFL",
+     "copyright": [
+      "Copyright 2014 The Eczar Project Authors (https://github.com/rosettatype/eczar)"
+     ],
+     "authors": [],
+     "notices": []
+    },
+    {
+     "name": "Hind",
+     "version": "weights 400, 500, 600",
+     "url": "http://scripts.sil.org/OFL",
+     "copyright": [
+      "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)"
+     ],
+     "authors": [],
+     "notices": []
+    }
+   ]
+  },
+  {
+   "license": "CC0-1.0",
+   "text": "CC0-1.0.txt",
+   "families": [
+    "Simple Icons"
+   ],
+   "items": [
+    {
+     "name": "Simple Icons (Instagram and Facebook glyphs)",
+     "version": "16.41.0",
+     "url": "https://simpleicons.org",
+     "copyright": [],
+     "authors": [],
+     "notices": []
+    }
+   ]
+  }
+ ]
+}

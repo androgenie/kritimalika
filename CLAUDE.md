@@ -70,13 +70,14 @@ installs software system-wide, signs a release, or can't be undone.
    without them he can never publish an update to the same app.
    **Before the first release build, confirm the app id** (`com.kritimalika.app` is a placeholder).
    Once an app is on Play or installed by friends, the id can't change.
-   Set `versionCode` 1 and `versionName` "1.0".
+   Set `versionCode` 1. `versionName` comes from `version` in `package.json` (now 1.0.0); Gradle reads it.
 
 ## Updating the app later
 
 When the website changes, Libin will give you a new `index.html` from the web build:
-copy it over `www/index.html`, run `npx cap sync android`, raise `versionCode` by 1 (and
-`versionName` if he wants), and build again.
+copy it over `www/index.html`, run `npx cap sync android`, raise `versionCode` by 1 in
+`android/app/build.gradle` (and `version` in `package.json`, which sets `versionName`, if he wants),
+and build again.
 
 ## Don't
 

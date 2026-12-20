@@ -2,7 +2,9 @@
   "name": "kritimalika",
   "version": "1.0.0",
   "description": "Kritimalika Android app (Capacitor)",
-  "scripts": {},
+  "scripts": {
+    "notices": "node tools/gen-notices.mjs"
+  },
   "keywords": [],
   "type": "commonjs",
   "dependencies": {
@@ -14,7 +16,10 @@
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "^9.2.0"
+    "@capacitor/cli": "^9.2.0",
+    "simple-icons": "^16.41.0"
   },
-  "private": true
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "author": "Libin Thathappilly <kklibin@proton.me>"
 }

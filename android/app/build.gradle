@@ -1,5 +1,8 @@
 apply plugin: 'com.android.application'
 
+// package.json is the single source of the version name. versionCode is raised by hand.
+def appVersion = new groovy.json.JsonSlurper().parse(rootProject.file('../package.json')).version
+
 def androidxAppCompatVersion = rootProject.ext.androidxAppCompatVersion
 def androidxCoordinatorLayoutVersion = rootProject.ext.androidxCoordinatorLayoutVersion
 def coreSplashScreenVersion = rootProject.ext.coreSplashScreenVersion
@@ -14,7 +17,7 @@ android {
         applicationId "io.github.androgenie.kritimalika"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode 1
-        versionName "1.0"
+        versionName appVersion
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

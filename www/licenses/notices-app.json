@@ -1,0 +1,689 @@
+{
+ "groups": [
+  {
+   "license": "Apache-2.0",
+   "text": "Apache-2.0.txt",
+   "families": [
+    "AndroidX",
+    "Guava",
+    "JSpecify",
+    "Java annotations",
+    "Kotlin libraries"
+   ],
+   "items": [
+    {
+     "name": "androidx.activity:activity",
+     "version": "1.13.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/activity#1.13.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.activity:activity-ktx",
+     "version": "1.13.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/activity#1.13.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.annotation:annotation-experimental",
+     "version": "1.4.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/annotation#1.4.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.annotation:annotation-jvm",
+     "version": "1.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/annotation#1.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.appcompat:appcompat",
+     "version": "1.8.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/appcompat#1.8.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.appcompat:appcompat-resources",
+     "version": "1.8.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/appcompat#1.8.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.arch.core:core-common",
+     "version": "2.2.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/arch-core#2.2.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.arch.core:core-runtime",
+     "version": "2.2.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/arch-core#2.2.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.collection:collection-jvm",
+     "version": "1.6.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/collection#1.6.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.compose.runtime:runtime-annotation-android",
+     "version": "1.9.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.9.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.concurrent:concurrent-futures",
+     "version": "1.1.0",
+     "url": "https://developer.android.com/topic/libraries/architecture/index.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.coordinatorlayout:coordinatorlayout",
+     "version": "1.3.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/coordinatorlayout#1.3.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.core:core",
+     "version": "1.19.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/core#1.19.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.core:core-ktx",
+     "version": "1.19.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/core#1.19.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.core:core-splashscreen",
+     "version": "1.2.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/core#1.2.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.core:core-viewtree",
+     "version": "1.0.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/core#1.0.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.cursoradapter:cursoradapter",
+     "version": "1.0.0",
+     "url": "http://developer.android.com/tools/extras/support-library.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.customview:customview",
+     "version": "1.0.0",
+     "url": "http://developer.android.com/tools/extras/support-library.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.drawerlayout:drawerlayout",
+     "version": "1.0.0",
+     "url": "http://developer.android.com/tools/extras/support-library.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.emoji2:emoji2",
+     "version": "1.3.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/emoji2#1.3.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.emoji2:emoji2-views-helper",
+     "version": "1.3.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/emoji2#1.3.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.fragment:fragment",
+     "version": "1.9.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/fragment#1.9.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.interpolator:interpolator",
+     "version": "1.0.0",
+     "url": "http://developer.android.com/tools/extras/support-library.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-common-jvm",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-livedata",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-livedata-core",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-livedata-core-ktx",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-process",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-runtime-android",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-runtime-ktx-android",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-viewmodel",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-viewmodel-android",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-viewmodel-ktx",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.lifecycle:lifecycle-viewmodel-savedstate-android",
+     "version": "2.10.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.10.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.loader:loader",
+     "version": "1.0.0",
+     "url": "http://developer.android.com/tools/extras/support-library.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.navigationevent:navigationevent-android",
+     "version": "1.0.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/navigationevent#1.0.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.profileinstaller:profileinstaller",
+     "version": "1.4.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/profileinstaller#1.4.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.resourceinspection:resourceinspection-annotation",
+     "version": "1.0.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/resourceinspection#1.0.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.savedstate:savedstate-android",
+     "version": "1.4.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/savedstate#1.4.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.savedstate:savedstate-ktx",
+     "version": "1.4.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/savedstate#1.4.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.startup:startup-runtime",
+     "version": "1.1.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/startup#1.1.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.tracing:tracing-android",
+     "version": "2.0.0",
+     "url": "https://developer.android.com/jetpack/androidx/releases/tracing#2.0.0",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.vectordrawable:vectordrawable",
+     "version": "1.1.0",
+     "url": "https://developer.android.com/jetpack/androidx",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.vectordrawable:vectordrawable-animated",
+     "version": "1.1.0",
+     "url": "https://developer.android.com/jetpack/androidx",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.versionedparcelable:versionedparcelable",
+     "version": "1.1.1",
+     "url": "http://developer.android.com/tools/extras/support-library.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.viewpager:viewpager",
+     "version": "1.0.0",
+     "url": "http://developer.android.com/tools/extras/support-library.html",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.webkit:webkit",
+     "version": "1.17.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/webkit#1.17.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.window:window",
+     "version": "1.5.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/window#1.5.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.window:window-core-android",
+     "version": "1.5.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/window#1.5.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "androidx.window:window-java",
+     "version": "1.5.1",
+     "url": "https://developer.android.com/jetpack/androidx/releases/window#1.5.1",
+     "copyright": [],
+     "authors": [
+      "The Android Open Source Project"
+     ],
+     "notices": []
+    },
+    {
+     "name": "com.google.guava:listenablefuture",
+     "version": "1.0",
+     "url": "https://github.com/google/guava",
+     "copyright": [],
+     "authors": [
+      "Kevin Bourrillion",
+      "Google"
+     ],
+     "notices": []
+    },
+    {
+     "name": "org.jetbrains.kotlin:kotlin-stdlib",
+     "version": "2.2.10",
+     "url": "https://kotlinlang.org/",
+     "copyright": [],
+     "authors": [
+      "Kotlin Team",
+      "JetBrains"
+     ],
+     "notices": []
+    },
+    {
+     "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+     "version": "1.9.0",
+     "url": "https://github.com/Kotlin/kotlinx.coroutines",
+     "copyright": [],
+     "authors": [
+      "JetBrains Team",
+      "JetBrains"
+     ],
+     "notices": []
+    },
+    {
+     "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm",
+     "version": "1.9.0",
+     "url": "https://github.com/Kotlin/kotlinx.coroutines",
+     "copyright": [],
+     "authors": [
+      "JetBrains Team",
+      "JetBrains"
+     ],
+     "notices": []
+    },
+    {
+     "name": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm",
+     "version": "1.7.3",
+     "url": "https://github.com/Kotlin/kotlinx.serialization",
+     "copyright": [],
+     "authors": [
+      "JetBrains Team",
+      "JetBrains"
+     ],
+     "notices": []
+    },
+    {
+     "name": "org.jetbrains:annotations",
+     "version": "23.0.0",
+     "url": "https://github.com/JetBrains/java-annotations",
+     "copyright": [],
+     "authors": [
+      "JetBrains Team",
+      "JetBrains"
+     ],
+     "notices": []
+    },
+    {
+     "name": "org.jspecify:jspecify",
+     "version": "1.0.0",
+     "url": "http://jspecify.org/",
+     "copyright": [],
+     "authors": [
+      "Kevin Bourrillion"
+     ],
+     "notices": []
+    }
+   ]
+  },
+  {
+   "license": "MIT",
+   "text": "MIT.txt",
+   "families": [
+    "Capacitor"
+   ],
+   "items": [
+    {
+     "name": "@capacitor/android",
+     "version": "9.2.0",
+     "url": "https://capacitorjs.com",
+     "copyright": [
+      "Copyright (c) 2017-present Drifty Co."
+     ],
+     "authors": [],
+     "notices": []
+    },
+    {
+     "name": "@capacitor/app",
+     "version": "9.0.2",
+     "url": "https://capacitorjs.com",
+     "copyright": [
+      "Copyright 2020-present Ionic"
+     ],
+     "authors": [],
+     "notices": []
+    },
+    {
+     "name": "@capacitor/share",
+     "version": "9.0.2",
+     "url": "https://capacitorjs.com",
+     "copyright": [
+      "Copyright 2020-present Ionic"
+     ],
+     "authors": [],
+     "notices": []
+    },
+    {
+     "name": "@capacitor/splash-screen",
+     "version": "9.0.2",
+     "url": "https://capacitorjs.com",
+     "copyright": [
+      "Copyright 2020-present Ionic"
+     ],
+     "authors": [],
+     "notices": []
+    }
+   ]
+  },
+  {
+   "license": "OFL-1.1",
+   "text": "OFL-1.1.txt",
+   "families": [
+    "Eczar",
+    "Hind"
+   ],
+   "items": [
+    {
+     "name": "Eczar",
+     "version": "weights 500, 600, 700",
+     "url": "https://scripts.sil.org/OFL",
+     "copyright": [
+      "Copyright 2014 The Eczar Project Authors (https://github.com/rosettatype/eczar)"
+     ],
+     "authors": [],
+     "notices": []
+    },
+    {
+     "name": "Hind",
+     "version": "weights 400, 500, 600",
+     "url": "http://scripts.sil.org/OFL",
+     "copyright": [
+      "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)"
+     ],
+     "authors": [],
+     "notices": []
+    }
+   ]
+  },
+  {
+   "license": "CC0-1.0",
+   "text": "CC0-1.0.txt",
+   "families": [
+    "Simple Icons"
+   ],
+   "items": [
+    {
+     "name": "Simple Icons (Instagram and Facebook glyphs)",
+     "version": "16.41.0",
+     "url": "https://simpleicons.org",
+     "copyright": [],
+     "authors": [],
+     "notices": []
+    }
+   ]
+  }
+ ]
+}
