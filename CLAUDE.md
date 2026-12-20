@@ -47,7 +47,7 @@ installs software system-wide, signs a release, or can't be undone.
    round and squircle masks; the mark must not be clipped.
 5. **Edge-to-edge**: recent Android (targetSdk 35/36) draws the app under the status and
    navigation bars. Capacitor 8+ handles this with its built-in SystemBars support. The page
-   already uses `viewport-fit=cover` and `env(safe-area-inset-*)`. Verify on an emulator that the
+   already uses `viewport-fit=cover` and `env(safe-area-inset-*)`. Verify on Libin's phone, connected over USB, that the
    top of the page and the bottom tab bar are not hidden behind system bars, and that the
    status-bar icons are light (the app is dark). Fix with config, not by editing the page, if possible.
 6. **Android behaviour to verify**:
@@ -60,17 +60,14 @@ installs software system-wide, signs a release, or can't be undone.
    - the theme toggle, saved list and Recall scores survive closing and reopening the app.
 7. **Debug build**: `npx cap sync android`, then `cd android && ./gradlew assembleDebug`.
    The APK is at `android/app/build/outputs/apk/debug/app-debug.apk`. Install with
-   `adb install -r` on a connected phone or emulator.
-8. **Release build**: first ask Libin which he wants:
-   - a signed APK to share with friends directly (sideloading), or
-   - an AAB for the Google Play Store.
-   Then create an upload keystore with `keytool`, keep its passwords in `keystore.properties`
-   (git-ignored), wire signing into `android/app/build.gradle`, and build
-   `assembleRelease` or `bundleRelease`. Remind him to back up the keystore and passwords:
+   `adb install -r` on Libin's phone, connected over USB.
+8. **Release build**: the release is a signed APK published on GitHub Releases (not an AAB).
+   The upload keystore is kept outside the repo and its passwords in `keystore.properties`
+   (git-ignored); `android/app/build.gradle` signs only when that file exists. Build with
+   `./gradlew assembleRelease`. Remind Libin to keep the keystore and passwords backed up:
    without them he can never publish an update to the same app.
-   **Before the first release build, confirm the app id** (`com.kritimalika.app` is a placeholder).
-   Once an app is on Play or installed by friends, the id can't change.
-   Set `versionCode` 1. `versionName` comes from `version` in `package.json` (now 1.0.0); Gradle reads it.
+   The app id is `io.github.androgenie.kritimalika` and must not change.
+   `versionName` comes from `version` in `package.json`; Gradle reads it.
 
 ## Updating the app later
 
@@ -78,6 +75,10 @@ When the website changes, Libin will give you a new `index.html` from the web bu
 copy it over `www/index.html`, run `npx cap sync android`, raise `versionCode` by 1 in
 `android/app/build.gradle` (and `version` in `package.json`, which sets `versionName`, if he wants),
 and build again.
+
+Kriti ids are permanent: share links and saved lists use them, and each is worked out from the
+kriti's title and composer. Before correcting a title or composer, keep the old id as an alias,
+and check that all ids stay unique.
 
 ## Don't
 
