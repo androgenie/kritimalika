@@ -1,0 +1,15 @@
+{
+  "appId": "com.kritimalika.app",
+  "appName": "Kritimalika",
+  "webDir": "www",
+  "backgroundColor": "#15110e",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "launchAutoHide": true,
+      "backgroundColor": "#15110e",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP"
+    }
+  }
+}
