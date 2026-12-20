@@ -1,5 +1,5 @@
 {
-  "appId": "com.kritimalika.app",
+  "appId": "io.github.androgenie.kritimalika",
   "appName": "Kritimalika",
   "webDir": "www",
   "backgroundColor": "#15110e",
@@ -10,6 +10,10 @@
       "backgroundColor": "#15110e",
       "showSpinner": false,
       "androidScaleType": "CENTER_CROP"
+    },
+    "SystemBars": {
+      "style": "DARK",
+      "initialViewportFitValueHint": "cover"
     }
   }
 }
