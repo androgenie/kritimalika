@@ -550,6 +550,7 @@ return `<div class="page" style="max-width:940px"><h2 class="ph">${title}</h2>${
 
 /* ---------- recall ---------- */
 const RC={mode:'raga',pool:'all',q:null,pick:null,right:0,total:0,streak:0,best:store.get('km-best',{raga:0,ear:0})};
+Object.assign(RC,store.get('km-score',{}));
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const any=a=>a[Math.random()*a.length|0];
 function distract(r,ear){const sig=x=>R[x].u+'|'+R[x].d;const base=ragas.filter(x=>x!==r&&x!=='Ragamalika'&&(!ear||(charted(x)&&sig(x)!==sig(r))));const out=[];if(charted(r)){const s=base.filter(charted).map(x=>[x,sim(r,x)]).sort((a,b)=>b[1]-a[1]).slice(0,5);if(s.length)out.push(any(s)[0])}const pool=shuffle(base.filter(x=>RG.get(x)>=3&&!out.includes(x)));while(out.length<3&&pool.length)out.push(pool.pop());const rest=shuffle(base.filter(x=>!out.includes(x)));while(out.length<3&&rest.length)out.push(rest.pop());return shuffle([r,...out])}
@@ -563,7 +564,7 @@ card=`<div class="rcard">${head}<div class="opts4">${ops}</div>${fb}</div>`}
 return `<h2 class="ph">Recall</h2><p class="lede">Test how well you remember. Name the raga of a kriti, or train your ear by naming a raga from the sound of its scale.</p>
 <div class="rbar"><div class="seg" role="group" aria-label="Mode"><button data-rmode="raga" aria-pressed="${RC.mode==='raga'}">Kriti to raga</button><button data-rmode="ear" aria-pressed="${RC.mode==='ear'}">Hear the raga</button></div><label class="notes" style="display:flex;gap:10px;align-items:center;margin:0">Practise from <select id="rpool">${pools.map(([v,l])=>`<option value="${v}" ${RC.pool===v?'selected':''}>${l}</option>`).join('')}</select></label></div>
 <p class="score" aria-live="polite"><b>${RC.right}</b> of <b>${RC.total}</b> right · Streak <b>${RC.streak}</b> · Best streak <b>${RC.best[RC.mode]||0}</b></p>${card}`}
-function answer(o){const q=RC.q;if(!q||RC.pick!=null)return;RC.pick=o;RC.total++;if(o===q.right){RC.right++;RC.streak++;if(RC.streak>(RC.best[RC.mode]||0)){RC.best[RC.mode]=RC.streak;store.set('km-best',RC.best)}}else RC.streak=0;render(false)}
+function answer(o){const q=RC.q;if(!q||RC.pick!=null)return;RC.pick=o;RC.total++;if(o===q.right){RC.right++;RC.streak++;if(RC.streak>(RC.best[RC.mode]||0)){RC.best[RC.mode]=RC.streak;store.set('km-best',RC.best)}}else RC.streak=0;store.set('km-score',{mode:RC.mode,pool:RC.pool,right:RC.right,total:RC.total,streak:RC.streak});render(false)}
 function playEar(){const b=$('#main .ear [data-play]');b&&playScale(b.closest('.pw').querySelector('.shape'),b)}
 function nextQ(){newQ();render(false);if(RC.mode==='ear')playEar();const f=$('#main .op');f&&f.focus({preventScroll:true})}
 
@@ -701,6 +702,16 @@ if(d.arc!=null){$$('[data-arc],[data-arcl]').forEach(x=>x.classList.toggle('on',
 if(b.id==='another'){pickDay=false;let k;do{k=pickPool[Math.random()*pickPool.length|0]}while(k.i===pickI);renderPick(k);return}
 });
 $('#scrim').onclick=()=>{if(detail)return closeDetail();if(panel)closePanel(panel)};
+$('#scrim').style.touchAction='none';
+$$('.panel').forEach(p=>{const body=p.querySelector('.pbody');let x,y,dy=0,mode=null;
+const reset=()=>{p.style.transform=p.style.transition='';dy=0;mode=null};
+p.addEventListener('touchstart',e=>{reset();if(e.touches.length>1||getComputedStyle(p.querySelector('.grab')).display==='none')return;x=e.touches[0].clientX;y=e.touches[0].clientY;mode='wait'},{passive:true});
+p.addEventListener('touchmove',e=>{if(!mode)return;const mx=e.touches[0].clientX-x,my=e.touches[0].clientY-y;
+if(mode==='wait'){if(Math.abs(mx)<6&&Math.abs(my)<6)return;const inBody=body.contains(e.target);
+if(my>Math.abs(mx)&&(!inBody||body.scrollTop<=0))mode='drag';else if(Math.abs(my)>Math.abs(mx)&&(!inBody||body.scrollHeight<=body.clientHeight))mode='block';else return mode=null}
+if(e.cancelable)e.preventDefault();if(mode==='drag'){dy=Math.max(0,my);p.style.transition='none';p.style.transform=`translateY(${dy}px)`}},{passive:false});
+p.addEventListener('touchend',()=>{const shut=dy>90;reset();if(shut)p.querySelector('.ptop button').click()});
+p.addEventListener('touchcancel',reset)});
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.f){const s=st[t.dataset.f];t.checked?s.add(t.value):s.delete(t.value);renderList()}else if(t.dataset.sel){st[t.dataset.sel]=t.value;renderList()}else if(t.id==='sort'){st.sort=t.value;renderList()}else if(t.id==='rsort'){rsort=t.value;fillRagaCards()}else if(t.id==='nadai'){TK.nadai=+t.value;const s=$('#tsyl');s.hidden=TK.nadai<2;s.innerHTML=(NADAI[TK.nadai][1]||'').split(' ').map((x,k)=>`<span data-sy="${k}">${x}</span>`).join('')}else if(t.id==='rpool'){RC.pool=t.value;RC.right=RC.total=RC.streak=0;RC.q=null;render(false)}});
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='q'){st.q=t.value;renderList()}else if(t.id==='ragaq'){ragaQ=t.value;renderFilters()}else if(t.id==='rq'){rq=t.value;fillRagaCards()}else if(t.id==='bpm'){TK.bpm=+t.value;$('#bpmv').textContent=TK.bpm+' a minute'}});
 document.addEventListener('pointerover',e=>{const w=e.target.closest&&e.target.closest('#wsvg .w');if(w&&e.pointerType==='mouse')setMela(+w.dataset.mela,false)});
