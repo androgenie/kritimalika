@@ -1,0 +1,17 @@
+Kritimalika is a garland of 724 Carnatic kritis, from concert standards to songs you may never have heard. It lists each kriti's title, raga and composer. It does not include lyrics, notation or recordings.
+
+• Search by kriti, raga or composer, and filter the list
+• See the shape many of its ragas trace, up the arohana and down the avarohana
+• Hear those scales played plainly, without gamakas, with a choice of sruti and a tanpura drone
+• Explore the 72 melakartas
+• Browse composers and sets such as the Pancharatna kritis
+• Learn the talas and keep time with them
+• Practise with Recall: name the raga of a kriti, or of a scale you hear
+• Save kritis to your own list and share links to them
+• Night and light themes
+
+The app works offline. It has no internet permission, no ads and no tracking. YouTube links open a search in another app.
+
+Raga assignments follow common concert practice and can differ between schools.
+
+Free software under GPL-3.0-or-later.
