@@ -524,7 +524,7 @@
     },
     {
      "name": "org.jetbrains.kotlin:kotlin-stdlib",
-     "version": "2.2.10",
+     "version": "2.2.20",
      "url": "https://kotlinlang.org/",
      "copyright": [],
      "authors": [
@@ -535,7 +535,7 @@
     },
     {
      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
-     "version": "1.9.0",
+     "version": "1.11.0",
      "url": "https://github.com/Kotlin/kotlinx.coroutines",
      "copyright": [],
      "authors": [
@@ -546,7 +546,7 @@
     },
     {
      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm",
-     "version": "1.9.0",
+     "version": "1.11.0",
      "url": "https://github.com/Kotlin/kotlinx.coroutines",
      "copyright": [],
      "authors": [
@@ -593,7 +593,8 @@
    "license": "MIT",
    "text": "MIT.txt",
    "families": [
-    "Capacitor"
+    "Capacitor",
+    "io.ionic.libs"
    ],
    "items": [
     {
@@ -617,6 +618,16 @@
      "notices": []
     },
     {
+     "name": "@capacitor/filesystem",
+     "version": "9.0.0",
+     "url": "https://capacitorjs.com",
+     "copyright": [
+      "Copyright (c) 2025 Ionic"
+     ],
+     "authors": [],
+     "notices": []
+    },
+    {
      "name": "@capacitor/share",
      "version": "9.0.2",
      "url": "https://capacitorjs.com",
@@ -634,6 +645,18 @@
       "Copyright 2020-present Ionic"
      ],
      "authors": [],
+     "notices": []
+    },
+    {
+     "name": "io.ionic.libs:ionfilesystem-android",
+     "version": "2.0.0",
+     "url": "https://github.com/ionic-team/ion-android-filesystem",
+     "copyright": [
+      "Copyright (c) 2025 Ionic"
+     ],
+     "authors": [
+      "Ionic"
+     ],
      "notices": []
     }
    ]

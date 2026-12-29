@@ -24,7 +24,7 @@ android {
     defaultConfig {
         applicationId "io.github.androgenie.kritimalika"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode 1
+        versionCode 2
         versionName appVersion
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
@@ -58,6 +58,20 @@ android {
         }
     }
 }
+
+// The page shows its own version (const VER), so it must match package.json.
+def checkPageVersion = tasks.register('checkPageVersion') {
+    def page = file('src/main/assets/public/index.html')
+    doLast {
+        def m = page.exists() ? (page.getText('UTF-8') =~ /const VER='([^']+)'/) : null
+        def found = m != null && m.find() ? m.group(1) : null
+        if (found != appVersion) {
+            throw new GradleException("Version mismatch: package.json says ${appVersion}, but the page in the app says ${found}. " +
+                "Make VER in www/index.html the same as package.json, then run: npx cap sync android")
+        }
+    }
+}
+tasks.named('preBuild') { dependsOn checkPageVersion }
 
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')

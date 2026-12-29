@@ -1,9 +1,10 @@
 {
   "name": "kritimalika",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Kritimalika Android app (Capacitor)",
   "scripts": {
-    "notices": "node tools/gen-notices.mjs"
+    "notices": "node tools/gen-notices.mjs",
+    "build:web": "node tools/build-web.mjs"
   },
   "keywords": [],
   "type": "commonjs",
@@ -11,6 +12,7 @@
     "@capacitor/android": "^9.2.0",
     "@capacitor/app": "^9.0.2",
     "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
     "@capacitor/share": "^9.0.2",
     "@capacitor/splash-screen": "^9.0.2"
   },

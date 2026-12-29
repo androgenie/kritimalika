@@ -1,0 +1,8 @@
+• Swara playground: build a phrase, play it over the tanpura and keep it in My phrases
+• See which ragas use the swaras in your phrase
+• Download many ragas and your own phrases as audio
+• Three tanpura styles: Plucked, Smooth and Twin
+• Restore your list or phrases from a link
+• New menu, with Talas and Playground on the bottom bar
+• Fixed: raga notes played sharp in 1.0.0; now they are in tune with the tanpura
+• Fixed: parent scales of Paras and Chintamani

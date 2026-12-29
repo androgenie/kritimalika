@@ -114,6 +114,13 @@ const family = g =>
   : g === 'org.apache.cordova' ? 'Apache Cordova'
   : g;
 
+// Libraries whose POM names the licence only as "License". Each was checked against the LICENSE file
+// in its own repository (read on 2026-12-22), and the exact copyright line is recorded here.
+const CHECKED = {
+  'io.ionic.libs:ionfilesystem-android': { license: 'MIT', copyright: ['Copyright (c) 2025 Ionic'],
+    source: 'https://github.com/ionic-team/ion-android-filesystem/blob/main/LICENSE' },
+};
+
 const android = [];
 for (const c of coords.values()) {
   const bin = cached(c).find(f => /\.(aar|jar)$/.test(f) && !/-(sources|javadoc)\.jar$/.test(f));
@@ -126,13 +133,14 @@ for (const c of coords.values()) {
   const who = `${c.group}:${c.artifact}`;
   const p = pom(c);
   if (!p.licenses.length) fail(`no licence declared for ${who}`);
-  const license = spdx(p.licenses[0], who);
+  const checked = CHECKED[who];
+  const license = checked ? checked.license : spdx(p.licenses[0], who);
   const files = legalFiles(fs.readFileSync(bin));
   // Keep every NOTICE, and any licence file that says more than the standard text.
   const standard = squash(read(at('www/licenses', license + '.txt')));
   const notices = files.filter(f => /notice/i.test(path.basename(f.file)) || !standard.startsWith(squash(f.text)));
   android.push({ family: family(c.group), license, name: who, version: c.version, url: p.url,
-    copyright: [], authors: p.authors, notices });
+    copyright: checked ? checked.copyright : [], authors: p.authors, notices });
 }
 
 const settings = read(at('android/capacitor.settings.gradle')) + read(at('android/settings.gradle'));

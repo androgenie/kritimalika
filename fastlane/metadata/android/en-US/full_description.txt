@@ -2,7 +2,11 @@ Kritimalika is a garland of 724 Carnatic kritis, from concert standards to songs
 
 • Search by kriti, raga or composer, and filter the list
 • See the shape many of its ragas trace, up the arohana and down the avarohana
-• Hear those scales played plainly, without gamakas, with a choice of sruti and a tanpura drone
+• Hear those scales played plainly, without gamakas, in tune with a tanpura drone and in the sruti you choose
+• Build your own phrases in the Swara playground, see which ragas use their swaras, and keep them in My phrases
+• Download many ragas and your own phrases as audio files
+• Choose from three tanpura styles: Plucked, Smooth and Twin
+• Restore your saved list or phrases from a link
 • Explore the 72 melakartas
 • Browse composers and sets such as the Pancharatna kritis
 • Learn the talas and keep time with them

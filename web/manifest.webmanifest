@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Kritimalika",
+  "short_name": "Kritimalika",
+  "description": "A garland of 724 Carnatic kritis. Browse by raga, composer and set, hear the shape of each raga, and explore the melakartas and talas.",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#15110e",
+  "theme_color": "#15110e",
+  "categories": ["music", "education", "entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Talas", "url": "/#view=talas", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Playground", "url": "/#view=play", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ],
+  "screenshots": [
+    { "src": "/icons/screen-narrow.webp", "sizes": "824x1830", "type": "image/webp", "form_factor": "narrow", "label": "Swara playground with its toolbar" },
+    { "src": "/icons/screen-wide.webp", "sizes": "1280x800", "type": "image/webp", "form_factor": "wide", "label": "Swara playground on a desktop, with the menu" }
+  ]
+}
